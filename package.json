@@ -1,0 +1,7 @@
+{
+  "name": "weather-closet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "天気とお出かけ先に合わせた3Dコーデ提案アプリ",
+  "scripts": { "start": "node server.js" }
+}
